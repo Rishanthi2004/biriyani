@@ -12,7 +12,7 @@ interface FoodCarouselProps {
 const SLIDE_INTERVAL_MS = 5500;
 
 export function FoodCarousel({ onAddById }: FoodCarouselProps) {
-  // Start on Special Mutton Biryani (index 1) so it looks immediately distinct from the Chicken Biryani Hero
+  // Start on Special Mutton Biriyani (index 1) so it contrasts immediately with the Hero
   const [active, setActive] = useState(1);
   const [direction, setDirection] = useState(1);
   const [isPaused, setIsPaused] = useState(false);
@@ -63,23 +63,23 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
     <section
       id="carousel"
       ref={sectionRef}
-      aria-label="Featured biryani editorial showcase"
+      aria-label="Featured biriyani editorial showcase"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className="relative w-full overflow-hidden border-y border-[#D4AF37]/15 bg-[#15120F] py-20 md:py-28 px-5 md:px-10"
+      className="relative w-full overflow-hidden border-b border-[#997115]/15 bg-[#F2ECE2] py-20 md:py-28 px-5 md:px-10"
     >
       <div className="mx-auto max-w-7xl">
         {/* Compact section top bar */}
-        <div className="mb-10 flex items-center justify-between gap-4 border-b border-[#F6F0E5]/10 pb-5">
+        <div className="mb-10 flex items-center justify-between gap-4 border-b border-[#1C1712]/10 pb-5">
           <div className="flex items-center gap-3">
-            <span className="h-px w-8 bg-[#D4AF37]" aria-hidden="true" />
-            <span className="text-[12px] font-medium tracking-[0.14em] text-[#D4AF37]">
-              Featured Biryanis
+            <span className="h-px w-8 bg-[#997115]" aria-hidden="true" />
+            <span className="text-[12px] font-medium tracking-[0.14em] text-[#997115]">
+              Featured Biriyanis
             </span>
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="mr-2 text-[13px] tracking-[0.08em] text-[#C4B9A6] tabular-nums">
+            <span className="mr-2 text-[13px] tracking-[0.08em] text-[#5E5448] tabular-nums">
               0{active + 1} / 0{CAROUSEL_SLIDES.length}
             </span>
             <motion.button
@@ -88,7 +88,7 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
               whileTap={{ scale: 0.92 }}
               onClick={prev}
               aria-label="Previous dish"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#F6F0E5]/20 bg-[#0B0A09]/40 text-[#F6F0E5] transition-colors hover:border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#0B0A09] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#1C1712]/20 bg-[#FFFFFF] text-[#1C1712] transition-colors hover:border-[#1C1712] hover:bg-[#1C1712] hover:text-[#FAF7F2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#997115]"
             >
               <ChevronLeft className="h-4 w-4" />
             </motion.button>
@@ -98,7 +98,7 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
               whileTap={{ scale: 0.92 }}
               onClick={next}
               aria-label="Next dish"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#F6F0E5]/20 bg-[#0B0A09]/40 text-[#F6F0E5] transition-colors hover:border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#0B0A09] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#1C1712]/20 bg-[#FFFFFF] text-[#1C1712] transition-colors hover:border-[#1C1712] hover:bg-[#1C1712] hover:text-[#FAF7F2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#997115]"
             >
               <ChevronRight className="h-4 w-4" />
             </motion.button>
@@ -107,7 +107,7 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
 
         {/* Distinct Asymmetric Split Showcase (Editorial left + Framed Photo right) */}
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Left Column: Crisp dark-canvas editorial info + dish details */}
+          {/* Left Column: Crisp light-canvas editorial info + dish details */}
           <motion.div
             style={{ x: copyX, opacity: copyOpacity }}
             className="order-2 lg:order-1 lg:col-span-5 flex flex-col will-change-transform"
@@ -120,22 +120,22 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
                 exit={{ opacity: 0, y: -14 }}
                 transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
               >
-                <p className="text-[12px] font-medium tracking-[0.12em] text-[#D4AF37]">
+                <p className="text-[12px] font-medium tracking-[0.12em] text-[#997115]">
                   {slide.label}
                 </p>
 
-                <h2 className="mt-3 font-serif text-[clamp(2.4rem,4vw,3.6rem)] font-medium leading-[1.06] text-[#F6F0E5] text-balance">
+                <h2 className="mt-3 font-serif text-[clamp(2.4rem,4vw,3.6rem)] font-medium leading-[1.06] text-[#1C1712] text-balance">
                   {slide.title}
                 </h2>
 
-                <p className="mt-4 text-[15px] md:text-[16px] leading-relaxed text-[#C4B9A6] max-w-md">
+                <p className="mt-4 text-[15px] md:text-[16px] leading-relaxed text-[#5E5448] max-w-md">
                   {slide.subtitle}
                 </p>
 
-                <div className="mt-8 flex flex-wrap items-center gap-6 border-t border-[#F6F0E5]/10 pt-6">
+                <div className="mt-8 flex flex-wrap items-center gap-6 border-t border-[#1C1712]/10 pt-6">
                   <div>
-                    <span className="block text-[12px] text-[#C4B9A6]">Handi Price</span>
-                    <span className="font-serif text-3xl font-medium text-[#F6F0E5] tabular-nums">
+                    <span className="block text-[12px] text-[#5E5448]">Handi Price</span>
+                    <span className="font-serif text-3xl font-medium text-[#1C1712] tabular-nums">
                       {formatPrice(slide.price)}
                     </span>
                   </div>
@@ -145,7 +145,7 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
                     whileHover={{ y: -2, scale: 1.03 }}
                     whileTap={{ scale: 0.97 }}
                     onClick={() => onAddById(slide.menuItemId)}
-                    className="gold-shimmer inline-flex min-h-[46px] items-center gap-2 rounded-full bg-[#D4AF37] px-6 py-2.5 text-[13px] font-semibold tracking-[0.03em] text-[#0B0A09] whitespace-nowrap shrink-0 transition-colors hover:bg-[#E8CA68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6F0E5]"
+                    className="gold-shimmer inline-flex min-h-[46px] items-center gap-2 rounded-full bg-[#1C1712] px-6 py-2.5 text-[13px] font-semibold tracking-[0.03em] text-[#FAF7F2] whitespace-nowrap shrink-0 transition-colors hover:bg-[#997115] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#997115]"
                   >
                     <Plus className="h-4 w-4" strokeWidth={2} />
                     <span>Add to Order</span>
@@ -157,7 +157,7 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
             {/* Auto-advance progress line */}
             <div
               aria-hidden="true"
-              className="mt-8 h-[2px] w-full overflow-hidden rounded-full bg-[#F6F0E5]/10"
+              className="mt-8 h-[2px] w-full overflow-hidden rounded-full bg-[#1C1712]/12"
             >
               {!isPaused && (
                 <motion.div
@@ -166,15 +166,15 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
                   animate={{ scaleX: 1 }}
                   transition={{ duration: SLIDE_INTERVAL_MS / 1000, ease: 'linear' }}
                   style={{ transformOrigin: 'left center' }}
-                  className="h-full w-full bg-[#D4AF37]"
+                  className="h-full w-full bg-[#997115]"
                 />
               )}
-              {isPaused && <div className="h-full w-full bg-[#D4AF37]/50" />}
+              {isPaused && <div className="h-full w-full bg-[#997115]/50" />}
             </div>
 
             {/* Interactive 5-dish thumbnail selector strip */}
             <div
-              aria-label="Choose featured biryani"
+              aria-label="Choose featured biriyani"
               className="mt-6 grid grid-cols-5 gap-2.5"
             >
               {CAROUSEL_SLIDES.map((item, idx) => {
@@ -186,10 +186,10 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
                     onClick={() => goTo(idx)}
                     aria-label={`Select ${item.title}`}
                     aria-pressed={isSelected}
-                    className={`group relative aspect-[4/3] overflow-hidden rounded-lg transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] ${
+                    className={`group relative aspect-[4/3] overflow-hidden rounded-lg transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#997115] ${
                       isSelected
-                        ? 'ring-2 ring-[#D4AF37] scale-[1.03]'
-                        : 'opacity-50 hover:opacity-90 ring-1 ring-white/10'
+                        ? 'ring-2 ring-[#997115] scale-[1.03] shadow-md'
+                        : 'opacity-55 hover:opacity-100 ring-1 ring-[#1C1712]/10'
                     }`}
                   >
                     <SafeImage
@@ -207,7 +207,7 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
           <div className="order-1 lg:order-2 lg:col-span-7">
             <motion.div
               style={{ clipPath: cardClip }}
-              className="relative aspect-[16/11] w-full overflow-hidden rounded-[20px] bg-[#0B0A09] ring-1 ring-[#D4AF37]/25 shadow-[0_30px_70px_-24px_rgba(0,0,0,0.85)] will-change-transform"
+              className="relative aspect-[16/11] w-full overflow-hidden rounded-[20px] bg-[#1C1712] ring-1 ring-[#997115]/25 shadow-[0_28px_60px_-24px_rgba(28,23,18,0.38)] will-change-transform"
             >
               <motion.div
                 style={{ scale: cardScale }}
@@ -233,10 +233,9 @@ export function FoodCarousel({ onAddById }: FoodCarouselProps) {
 
               <SteamOverlay intensity="subtle" />
 
-              {/* Subtle bottom vignette inside frame */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0B0A09]/70 to-transparent"
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#1C1712]/55 to-transparent"
               />
             </motion.div>
           </div>

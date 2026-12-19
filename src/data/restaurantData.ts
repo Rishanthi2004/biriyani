@@ -1,4 +1,4 @@
-export type MenuCategory = 'All' | 'Biryanis' | 'Starters & Grill' | 'Beverages';
+export type MenuCategory = 'All' | 'Biriyanis' | 'Starters & Grill' | 'Beverages';
 
 export interface ImageFraming {
   src: string;
@@ -62,7 +62,7 @@ export const IMAGES = {
 
 export const RESTAURANT_INFO = {
   brand: 'Zafraan',
-  fullTitle: 'Zafraan Royal Dum Biryani House',
+  fullTitle: 'Zafraan Royal Dum Biriyani House',
   phoneDisplay: '+1 (415) 890-4218',
   whatsappNumber: '14158904218',
   email: 'reservations@zafraanhouse.com',
@@ -77,7 +77,7 @@ export const RESTAURANT_INFO = {
 
 export const MENU_CATEGORIES: MenuCategory[] = [
   'All',
-  'Biryanis',
+  'Biriyanis',
   'Starters & Grill',
   'Beverages',
 ];
@@ -85,15 +85,15 @@ export const MENU_CATEGORIES: MenuCategory[] = [
 export const MENU_ITEMS: MenuItem[] = [
   {
     id: 'royal-chicken-biryani',
-    name: 'Royal Chicken Biryani',
-    category: 'Biryanis',
+    name: 'Royal Chicken Biriyani',
+    category: 'Biriyanis',
     description: 'Slow-cooked saffron basmati layered with spiced chicken and golden shallots.',
     price: 16.9,
     serveNote: 'Serves 1–2',
     isHotBiryani: true,
     image: {
       src: IMAGES.chickenBiryani,
-      alt: 'Royal Chicken Biryani steaming in a hammered copper handi',
+      alt: 'Royal Chicken Biriyani steaming in a hammered copper handi',
       objectPosition: '50% 56%',
       baseScale: 1.03,
       transformOrigin: '50% 56%',
@@ -101,8 +101,8 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'special-mutton-biryani',
-    name: 'Special Mutton Biryani',
-    category: 'Biryanis',
+    name: 'Special Mutton Biriyani',
+    category: 'Biriyanis',
     description: 'Tender bone-in goat braised overnight with aged rice, ghee, and rosewater.',
     price: 21.9,
     serveNote: 'Serves 1–2',
@@ -110,7 +110,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isSignature: true,
     image: {
       src: IMAGES.muttonBiryani,
-      alt: 'Special Mutton Biryani in a dark bronze handi beside candlelight',
+      alt: 'Special Mutton Biriyani in a dark bronze handi beside candlelight',
       objectPosition: '50% 52%',
       baseScale: 1.02,
       transformOrigin: '50% 52%',
@@ -118,15 +118,15 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'hyderabadi-dum-biryani',
-    name: 'Hyderabadi Dum Biryani',
-    category: 'Biryanis',
-    description: 'Kacchi-style pastry-sealed pot biryani with saffron milk, salan, and raita.',
+    name: 'Hyderabadi Dum Biriyani',
+    category: 'Biriyanis',
+    description: 'Kacchi-style pastry-sealed pot biriyani with saffron milk, salan, and raita.',
     price: 18.5,
     serveNote: 'Serves 1–2',
     isHotBiryani: true,
     image: {
       src: IMAGES.hyderabadiDumBiryani,
-      alt: 'Hyderabadi Dum Biryani in a cracked wheat-pastry sealed brass handi with salan and raita',
+      alt: 'Hyderabadi Dum Biriyani in a cracked wheat-pastry sealed brass handi with salan and raita',
       objectPosition: '50% 50%',
       baseScale: 1.01,
       transformOrigin: '50% 50%',
@@ -134,15 +134,15 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'tandoori-chicken-biryani',
-    name: 'Tandoori Chicken Biryani',
-    category: 'Biryanis',
+    name: 'Tandoori Chicken Biriyani',
+    category: 'Biriyanis',
     description: 'Char-smoked tandoori leg quarter resting over fragrant saffron basmati rice.',
     price: 19.5,
     serveNote: 'Serves 1–2',
     isHotBiryani: true,
     image: {
       src: IMAGES.tandooriChickenBiryani,
-      alt: 'Smoky Tandoori Chicken Biryani with blister-charred leg quarter in black hammered bowl',
+      alt: 'Smoky Tandoori Chicken Biriyani with blister-charred leg quarter in black hammered bowl',
       objectPosition: '50% 50%',
       baseScale: 1.01,
       transformOrigin: '50% 50%',
@@ -150,15 +150,15 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'prawn-biryani',
-    name: 'Prawn Biryani',
-    category: 'Biryanis',
+    name: 'Prawn Biriyani',
+    category: 'Biriyanis',
     description: 'Seared jumbo tiger prawns glazed in coastal spice over saffron rice.',
     price: 22.9,
     serveNote: 'Serves 1–2',
     isHotBiryani: true,
     image: {
       src: IMAGES.prawnBiryani,
-      alt: 'Coastal Prawn Biryani with seared tiger prawns and charred lime',
+      alt: 'Coastal Prawn Biriyani with seared tiger prawns and charred lime',
       objectPosition: '52% 48%',
       baseScale: 1.02,
       transformOrigin: '52% 48%',
@@ -166,15 +166,15 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'egg-biryani',
-    name: 'Egg Biryani',
-    category: 'Biryanis',
+    name: 'Egg Biriyani',
+    category: 'Biriyanis',
     description: 'Roasted masala-coated eggs nestled in aromatic handi-steamed basmati.',
     price: 13.9,
     serveNote: 'Serves 1',
     isHotBiryani: true,
     image: {
       src: IMAGES.eggBiryani,
-      alt: 'Royal Egg Biryani in a blackened clay pot with brass spoon',
+      alt: 'Royal Egg Biriyani in a blackened clay pot with brass spoon',
       objectPosition: '48% 48%',
       baseScale: 1.03,
       transformOrigin: '48% 48%',
@@ -275,15 +275,15 @@ export const MENU_ITEMS: MenuItem[] = [
 export const HERO_SLIDES = [
   {
     src: IMAGES.chickenBiryani,
-    alt: 'Ultra-realistic steaming Royal Chicken Dum Biryani in a dark copper handi',
+    alt: 'Ultra-realistic steaming Royal Chicken Dum Biriyani in a dark copper handi',
   },
   {
     src: IMAGES.hyderabadiDumBiryani,
-    alt: 'Pastry-sealed Hyderabadi Dum Biryani steaming in an earthen brass pot',
+    alt: 'Pastry-sealed Hyderabadi Dum Biriyani steaming in an earthen brass pot',
   },
   {
     src: IMAGES.tandooriChickenBiryani,
-    alt: 'Smoky Tandoori Chicken Biryani with flame-charred leg quarter',
+    alt: 'Smoky Tandoori Chicken Biriyani with flame-charred leg quarter',
   },
 ];
 
@@ -292,12 +292,12 @@ export const CAROUSEL_SLIDES: CarouselSlide[] = [
     id: 'slide-chicken',
     menuItemId: 'royal-chicken-biryani',
     label: '01 · House Classic',
-    title: 'Royal Chicken Biryani',
+    title: 'Royal Chicken Biriyani',
     subtitle: 'Aged basmati, saffron milk, and tender spice-roasted chicken sealed in copper.',
     price: 16.9,
     image: {
       src: IMAGES.chickenBiryani,
-      alt: 'Royal Chicken Biryani steaming in hammered copper handi',
+      alt: 'Royal Chicken Biriyani steaming in hammered copper handi',
       objectPosition: '50% 56%',
     },
   },
@@ -305,12 +305,12 @@ export const CAROUSEL_SLIDES: CarouselSlide[] = [
     id: 'slide-mutton',
     menuItemId: 'special-mutton-biryani',
     label: '02 · Chef’s Reserve',
-    title: 'Special Mutton Biryani',
+    title: 'Special Mutton Biriyani',
     subtitle: 'Slow-braised bone-in mutton layered with rose petals, ghee, and caramelized shallots.',
     price: 21.9,
     image: {
       src: IMAGES.muttonBiryani,
-      alt: 'Special Mutton Biryani in dark bronze serving vessel',
+      alt: 'Special Mutton Biriyani in dark bronze serving vessel',
       objectPosition: '50% 50%',
     },
   },
@@ -318,12 +318,12 @@ export const CAROUSEL_SLIDES: CarouselSlide[] = [
     id: 'slide-egg',
     menuItemId: 'egg-biryani',
     label: '03 · Clay Pot Craft',
-    title: 'Egg Dum Biryani',
+    title: 'Egg Dum Biriyani',
     subtitle: 'Golden-roasted halved eggs over fragrant saffron-streaked basmati rice.',
     price: 13.9,
     image: {
       src: IMAGES.eggBiryani,
-      alt: 'Egg Dum Biryani served in a blackened clay handi',
+      alt: 'Egg Dum Biriyani served in a blackened clay handi',
       objectPosition: '50% 48%',
     },
   },
@@ -331,12 +331,12 @@ export const CAROUSEL_SLIDES: CarouselSlide[] = [
     id: 'slide-prawn',
     menuItemId: 'prawn-biryani',
     label: '04 · Coastal Catch',
-    title: 'Prawn Biryani',
+    title: 'Prawn Biriyani',
     subtitle: 'Charred jumbo tiger prawns kissed with curry leaves and smoky coastal lime.',
     price: 22.9,
     image: {
       src: IMAGES.prawnBiryani,
-      alt: 'Prawn Biryani topped with seared tiger prawns',
+      alt: 'Prawn Biriyani topped with seared tiger prawns',
       objectPosition: '50% 48%',
     },
   },
@@ -344,12 +344,12 @@ export const CAROUSEL_SLIDES: CarouselSlide[] = [
     id: 'slide-dum',
     menuItemId: 'hyderabadi-dum-biryani',
     label: '05 · Heritage Seal',
-    title: 'Special Dum Biryani',
+    title: 'Special Dum Biriyani',
     subtitle: 'Steamed under pastry crust to lock in cardamom, star anise, and delicate mint aroma.',
     price: 18.5,
     image: {
       src: IMAGES.hyderabadiDumBiryani,
-      alt: 'Pastry-sealed Special Hyderabadi Dum Biryani cracked open with salan and raita',
+      alt: 'Pastry-sealed Special Hyderabadi Dum Biriyani cracked open with salan and raita',
       objectPosition: '50% 50%',
     },
   },
@@ -372,7 +372,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     caption: 'Cracked tableside to release saffron aroma',
     image: {
       src: IMAGES.hyderabadiDumBiryani,
-      alt: 'Hyderabadi dum biryani pastry crust cracked open beside mirchi ka salan',
+      alt: 'Hyderabadi dum biriyani pastry crust cracked open beside mirchi ka salan',
       objectPosition: '50% 50%',
     },
   },
@@ -382,7 +382,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     caption: 'Smoky charred finishes directly over glowing embers',
     image: {
       src: IMAGES.tandooriChickenBiryani,
-      alt: 'Tandoori chicken biryani beside glowing clay tandoor flames',
+      alt: 'Tandoori chicken biriyani beside glowing clay tandoor flames',
       objectPosition: '50% 50%',
     },
   },
@@ -399,7 +399,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
   {
     id: 'gal-5',
     title: 'Artisan Small Plates',
-    caption: 'Crisp fiery starters crafted to pair with biryani',
+    caption: 'Crisp fiery starters crafted to pair with biriyani',
     image: {
       src: IMAGES.dragonChicken,
       alt: 'Glazed dragon chicken with cashews and red chilies',
@@ -425,7 +425,7 @@ export const CUSTOMER_REVIEWS: ReviewItem[] = [
     role: 'Culinary Writer · San Francisco',
     rating: 5,
     quote:
-      'The moment the copper handi lid lifted, saffron and cardamom filled the table. Easily the finest mutton dum biryani I have tasted in years.',
+      'The moment the copper handi lid lifted, saffron and cardamom filled the table. Easily the finest mutton dum biriyani I have tasted in years.',
   },
   {
     id: 'rev-2',
@@ -433,7 +433,7 @@ export const CUSTOMER_REVIEWS: ReviewItem[] = [
     role: 'Regular Guest · Evening Dining',
     rating: 5,
     quote:
-      'Every grain of rice stays feather-light and distinct. Pair the Royal Chicken Biryani with Chicken 65 and fresh lime juice—it is unforgettable.',
+      'Every grain of rice stays feather-light and distinct. Pair the Royal Chicken Biriyani with Chicken 65 and fresh lime juice—it is unforgettable.',
   },
   {
     id: 'rev-3',
@@ -441,7 +441,7 @@ export const CUSTOMER_REVIEWS: ReviewItem[] = [
     role: 'Architectural Photographer · Bay Area',
     rating: 5,
     quote:
-      'Dim brass lighting, deeply serene ambiance, and coastal prawn biryani that hits every note of smoke, warmth, and restraint.',
+      'Dim brass lighting, deeply serene ambiance, and coastal prawn biriyani that hits every note of smoke, warmth, and restraint.',
   },
   {
     id: 'rev-4',

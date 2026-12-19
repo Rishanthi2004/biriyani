@@ -20,12 +20,12 @@ export function SafeImage({
   if (hasError) {
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#1C1814] via-[#15120F] to-[#0B0A09] text-[#C4B9A6] p-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#F2ECE2] via-[#FAF7F2] to-[#EDE5D8] text-[#5E5448] p-6 text-center ${className}`}
         role="img"
         aria-label={framing.alt}
       >
-        <UtensilsCrossed className="w-7 h-7 text-[#D4AF37]/60 mb-2" strokeWidth={1.5} />
-        <span className="font-serif text-base text-[#F6F0E5]/90">{framing.alt}</span>
+        <UtensilsCrossed className="w-7 h-7 text-[#997115]/70 mb-2" strokeWidth={1.5} />
+        <span className="font-serif text-base text-[#1C1712]">{framing.alt}</span>
       </div>
     );
   }
@@ -33,7 +33,7 @@ export function SafeImage({
   const baseScale = framing.baseScale ?? 1;
 
   return (
-    <div className={`relative overflow-hidden bg-[#15120F] ${className}`}>
+    <div className={`relative overflow-hidden bg-[#EDE5D8] ${className}`}>
       <div
         className="w-full h-full transition-transform duration-700 ease-out"
         style={{

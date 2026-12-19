@@ -1,6 +1,6 @@
 {
-  "name": "Zafraan — Royal Dum Biryani House",
-  "description": "Experience the royal taste of authentic slow-cooked dum biryani, charred tandoori starters, and five-star dining elegance.",
+  "name": "Zafraan — Royal Dum Biriyani House",
+  "description": "Experience the royal taste of authentic slow-cooked dum biriyani, charred tandoori starters, and five-star dining elegance.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

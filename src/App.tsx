@@ -170,12 +170,12 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen w-full bg-[#0B0A09] text-[#F6F0E5]">
+      <div className="min-h-screen w-full bg-[#FAF7F2] text-[#1C1712]">
         {/* Thin golden scroll progress bar gliding across top edge */}
         <motion.div
           aria-hidden="true"
           style={{ scaleX, transformOrigin: '0% 50%' }}
-          className="fixed inset-x-0 top-0 z-50 h-[2px] bg-gradient-to-r from-[#A68421] via-[#D4AF37] to-[#E8CA68] pointer-events-none"
+          className="fixed inset-x-0 top-0 z-50 h-[2px] bg-gradient-to-r from-[#997115] via-[#C59B27] to-[#E4C361] pointer-events-none"
         />
 
         <Navbar cartCount={cartCount} onOpenCart={() => setCartOpen(true)} />
@@ -217,9 +217,9 @@ export default function App() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 12 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-              className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 inline-flex items-center gap-2.5 rounded-full border border-[#D4AF37]/40 bg-[#15120F]/95 px-5 py-2.5 text-[13px] font-medium text-[#F6F0E5] shadow-2xl backdrop-blur-md whitespace-nowrap"
+              className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 inline-flex items-center gap-2.5 rounded-full border border-[#997115]/30 bg-[#1C1712]/95 px-5 py-2.5 text-[13px] font-medium text-[#FAF7F2] shadow-2xl backdrop-blur-md whitespace-nowrap"
             >
-              <Check className="h-4 w-4 text-[#D4AF37]" strokeWidth={2.25} />
+              <Check className="h-4 w-4 text-[#E4C361]" strokeWidth={2.25} />
               <span>{toastMessage}</span>
               <button
                 type="button"
@@ -227,7 +227,7 @@ export default function App() {
                   setToastMessage(null);
                   setCartOpen(true);
                 }}
-                className="ml-1.5 font-semibold text-[#D4AF37] underline-offset-4 hover:underline"
+                className="ml-1.5 font-semibold text-[#E4C361] underline-offset-4 hover:underline"
               >
                 View Bag
               </button>
@@ -247,7 +247,7 @@ export default function App() {
               whileHover={{ y: -3, scale: 1.06 }}
               whileTap={{ scale: 0.94 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-              className="fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4AF37]/45 bg-[#15120F]/90 text-[#D4AF37] shadow-2xl backdrop-blur-md transition-colors hover:bg-[#D4AF37] hover:text-[#0B0A09] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+              className="fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#1C1712]/20 bg-[#FFFFFF]/95 text-[#1C1712] shadow-lg backdrop-blur-md transition-colors hover:bg-[#1C1712] hover:text-[#FAF7F2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#997115]"
             >
               <ArrowUp className="h-4 w-4" strokeWidth={2} />
             </motion.button>

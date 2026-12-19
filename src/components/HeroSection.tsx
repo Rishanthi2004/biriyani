@@ -41,7 +41,7 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
     <section
       id="top"
       ref={heroRef}
-      className="relative flex min-h-screen w-full items-end md:items-center overflow-hidden bg-[#0B0A09] pt-24 pb-20 md:py-28"
+      className="relative flex min-h-screen w-full items-end md:items-center overflow-hidden bg-[#1C1712] pt-24 pb-20 md:py-28"
     >
       {/* Cinematic full-screen background with scroll blur & aperture zoom */}
       <motion.div
@@ -66,14 +66,18 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
         </AnimatePresence>
       </motion.div>
 
-      {/* Measured contrast scrims */}
+      {/* Rich photographic scrims fading cleanly at bottom into the ivory page */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-r from-[#0B0A09]/92 via-[#0B0A09]/56 to-[#0B0A09]/35"
+        className="absolute inset-0 bg-gradient-to-r from-[#1C1712]/88 via-[#1C1712]/48 to-[#1C1712]/20"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-t from-[#0B0A09] via-transparent to-[#0B0A09]/50"
+        className="absolute inset-0 bg-gradient-to-t from-[#1C1712]/80 via-transparent to-[#1C1712]/40"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#FAF7F2] to-transparent opacity-15"
       />
 
       {/* Ambient drifting light, rising steam, and floating spice motes */}
@@ -99,15 +103,15 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
               style={{ transformOrigin: 'left center' }}
-              className="h-px w-8 bg-[#D4AF37]"
+              className="h-px w-8 bg-[#E4C361]"
               aria-hidden="true"
             />
-            <p className="text-[13px] font-medium tracking-[0.14em] text-[#D4AF37]">
-              Zafraan · Royal Dum Biryani House
+            <p className="text-[13px] font-medium tracking-[0.14em] text-[#E4C361]">
+              Zafraan · Royal Dum Biriyani House
             </p>
           </motion.div>
 
-          <h1 className="font-serif text-[clamp(3rem,6.5vw,5.25rem)] font-medium leading-[1.03] tracking-[-0.015em] text-[#F6F0E5] text-balance">
+          <h1 className="font-serif text-[clamp(3rem,6.5vw,5.25rem)] font-medium leading-[1.03] tracking-[-0.015em] text-[#FAF7F2] text-balance">
             {HEADLINE_WORDS.map((word, idx) => (
               <motion.span
                 key={word}
@@ -134,9 +138,9 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.56, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-6 max-w-lg text-[16px] md:text-[18px] leading-relaxed text-[#E3D9C7]"
+            className="mt-6 max-w-lg text-[16px] md:text-[18px] leading-relaxed text-[#F2ECE2]"
           >
-            Experience the Royal Taste of Authentic Biryani.
+            Experience the Royal Taste of Authentic Biriyani.
           </motion.p>
 
           <motion.div
@@ -149,7 +153,7 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
               href="#menu"
               whileHover={{ y: -2, scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="gold-shimmer inline-flex min-h-[48px] items-center justify-center rounded-full bg-[#D4AF37] px-8 py-3 text-[14px] font-semibold tracking-[0.03em] text-[#0B0A09] whitespace-nowrap shrink-0 transition-colors duration-200 hover:bg-[#E8CA68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6F0E5]"
+              className="gold-shimmer inline-flex min-h-[48px] items-center justify-center rounded-full bg-[#E4C361] px-8 py-3 text-[14px] font-semibold tracking-[0.03em] text-[#1C1712] whitespace-nowrap shrink-0 transition-colors duration-200 hover:bg-[#F2D67D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF7F2]"
             >
               Explore Menu
             </motion.a>
@@ -158,7 +162,7 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
               onClick={onOrderNow}
               whileHover={{ y: -2, scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#F6F0E5]/35 bg-[#0B0A09]/45 px-7 py-3 text-[14px] font-medium tracking-[0.03em] text-[#F6F0E5] whitespace-nowrap shrink-0 backdrop-blur-sm transition-colors duration-200 hover:border-[#D4AF37] hover:text-[#D4AF37] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#FAF7F2]/45 bg-[#1C1712]/35 px-7 py-3 text-[14px] font-medium tracking-[0.03em] text-[#FAF7F2] whitespace-nowrap shrink-0 backdrop-blur-sm transition-colors duration-200 hover:border-[#E4C361] hover:text-[#E4C361] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E4C361]"
             >
               <span>Order Now</span>
               <ArrowDownRight className="h-4 w-4" strokeWidth={1.75} />
@@ -170,9 +174,9 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
       {/* Subtle floating scroll cue */}
       <motion.a
         href="#carousel"
-        aria-label="Scroll to featured biryanis"
+        aria-label="Scroll to featured biriyanis"
         style={{ opacity: hintOpacity }}
-        className="bob-slow hidden md:flex absolute bottom-9 left-1/2 -translate-x-1/2 z-10 flex-col items-center gap-1.5 text-[#E3D9C7]/80 hover:text-[#D4AF37] transition-colors"
+        className="bob-slow hidden md:flex absolute bottom-9 left-1/2 -translate-x-1/2 z-10 flex-col items-center gap-1.5 text-[#F2ECE2]/85 hover:text-[#E4C361] transition-colors"
       >
         <span className="text-[11px] tracking-[0.14em]">Scroll</span>
         <ChevronDown className="h-4 w-4" strokeWidth={1.75} />
@@ -189,8 +193,8 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
               onClick={() => setSlideIndex(idx)}
               className={`relative h-0.5 overflow-hidden transition-all duration-500 ${
                 idx === slideIndex
-                  ? 'w-12 bg-[#F6F0E5]/25'
-                  : 'w-5 bg-[#F6F0E5]/30 hover:bg-[#F6F0E5]/60'
+                  ? 'w-12 bg-[#FAF7F2]/30'
+                  : 'w-5 bg-[#FAF7F2]/35 hover:bg-[#FAF7F2]/70'
               }`}
             >
               {idx === slideIndex && (
@@ -200,13 +204,13 @@ export function HeroSection({ onOrderNow }: HeroSectionProps) {
                   animate={{ scaleX: 1 }}
                   transition={{ duration: SLIDE_DURATION_MS / 1000, ease: 'linear' }}
                   style={{ transformOrigin: 'left center' }}
-                  className="absolute inset-0 bg-[#D4AF37]"
+                  className="absolute inset-0 bg-[#E4C361]"
                 />
               )}
             </button>
           ))}
         </div>
-        <p className="hidden sm:block text-[12px] tracking-[0.08em] text-[#C4B9A6] tabular-nums">
+        <p className="hidden sm:block text-[12px] tracking-[0.08em] text-[#F2ECE2]/85 tabular-nums">
           0{slideIndex + 1} / 0{HERO_SLIDES.length}
         </p>
       </div>
