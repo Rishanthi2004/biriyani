@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-obsidian: #0B0A09;
+  --color-espresso: #15120F;
+  --color-charcoal: #1C1814;
+  --color-cream: #F6F0E5;
+  --color-sand: #C4B9A6;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E8CA68;
+  --color-gold-deep: #A68421;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #0B0A09;
+  color: #F6F0E5;
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #0B0A09;
+  color: #F6F0E5;
+  overflow-x: clip;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0A09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}
+
+/* Compositor-only steam rising wisps */
+@keyframes steamRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scaleX(0.92);
+  }
+  28% {
+    opacity: 0.42;
+  }
+  65% {
+    opacity: 0.24;
+    transform: translate3d(10px, -42px, 0) scaleX(1.18);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-6px, -96px, 0) scaleX(1.4);
+  }
+}
+
+@keyframes steamRiseAlt {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scaleX(1);
+  }
+  30% {
+    opacity: 0.34;
+  }
+  70% {
+    opacity: 0.18;
+    transform: translate3d(-12px, -50px, 0) scaleX(1.25);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(8px, -110px, 0) scaleX(1.48);
+  }
+}
+
+@keyframes moteFloat {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) rotate(0deg);
+  }
+  20% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(28px, -90px, 0) rotate(120deg);
+  }
+}
+
+@keyframes galleryMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes ribbonMarqueeReverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes floatOrbit {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.28;
+  }
+  33% {
+    transform: translate3d(26px, -18px, 0) scale(1.08);
+    opacity: 0.42;
+  }
+  66% {
+    transform: translate3d(-20px, 14px, 0) scale(0.95);
+    opacity: 0.22;
+  }
+}
+
+@keyframes btnShimmer {
+  0% {
+    transform: translate3d(-120%, 0, 0) skewX(-20deg);
+  }
+  100% {
+    transform: translate3d(240%, 0, 0) skewX(-20deg);
+  }
+}
+
+@keyframes bobSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translate3d(0, 7px, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes mapBeacon {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.65;
+  }
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.steam-wisp {
+  animation: steamRise 7.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  will-change: transform, opacity;
+}
+
+.steam-wisp-alt {
+  animation: steamRiseAlt 9.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  will-change: transform, opacity;
+}
+
+.spice-mote {
+  animation: moteFloat 11s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.gallery-marquee-track {
+  animation: galleryMarquee 40s linear infinite;
+  will-change: transform;
+}
+
+.gallery-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.ribbon-marquee-reverse {
+  animation: ribbonMarqueeReverse 34s linear infinite;
+  will-change: transform;
+}
+
+.float-gentle {
+  animation: floatGentle 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.float-orbit {
+  animation: floatOrbit 14s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.bob-slow {
+  animation: bobSlow 2.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.map-beacon {
+  animation: mapBeacon 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  will-change: transform, opacity;
+}
+
+.gold-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.gold-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.38),
+    transparent
+  );
+  transform: translate3d(-140%, 0, 0) skewX(-20deg);
+  pointer-events: none;
+}
+
+.gold-shimmer:hover::after {
+  animation: btnShimmer 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .steam-wisp,
+  .steam-wisp-alt,
+  .spice-mote,
+  .gallery-marquee-track,
+  .ribbon-marquee-reverse,
+  .float-gentle,
+  .float-orbit,
+  .bob-slow,
+  .map-beacon,
+  .gold-shimmer::after {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
